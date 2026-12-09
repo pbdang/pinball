@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nebula Pinball — Stellar Drift</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070312;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    width: min(100vw, calc(100vh * 1280 / 960));
+    height: min(100vh, calc(100vw * 960 / 1280));
+    display: block;
+    background: #070312;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="960"></canvas>
+<script type="module">
+  import { makeGame } from './src/main.js';
+  makeGame(document.getElementById('game'));
+</script>
+</body>
+</html>
